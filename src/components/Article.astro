@@ -37,7 +37,7 @@ const formattedDate = date.toLocaleDateString("en-US", {
   <Prose>
     <slot />
     {faq && <section class="article-faq" aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>{faq.map(item=><section><h3>{item.question}</h3><p>{item.answer}</p></section>)}</section>}
-    {ctaEnd && <section id="cta-end" class="guide-cta"><h2>{ctaEnd.heading}</h2><p>{ctaEnd.text}</p><p class="cta-links">{ctaEnd.links.map(link=><a href={link.url} rel="sponsored">{link.label}</a>)}</p></section>}
+    {ctaEnd && <section id="cta-end" class="guide-cta"><h2>{ctaEnd.heading}</h2><p>{ctaEnd.text}</p><p class="cta-links">{ctaEnd.links.map(link=><a href={link.url} rel={link.url.includes("accountexecutivejobs.com") ? undefined : "sponsored"}>{link.label}</a>)}</p></section>}
   </Prose>
 </article>
 

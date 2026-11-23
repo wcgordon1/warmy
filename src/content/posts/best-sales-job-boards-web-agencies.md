@@ -14,7 +14,7 @@ A web agency needs a salesperson who can sell the work it can deliver. For a cle
 
 <p class="disclosure">Disclosure: Will Gordon owns Warm Websites and Account Executive Jobs. This is an editorial comparison of public documentation, not an independent placement study. Product details were reviewed on October 23, 2026.</p>
 
-<div id="cta-beginning" class="guide-cta"><p><strong>Hiring an agency account executive?</strong> Start with the <a href="https://accountexecutivejobs.com/hire-account-executives?utm_source=warmwebsites.com&utm_medium=editorial&utm_campaign=best-sales-job-boards-web-agencies&utm_content=beginning" rel="sponsored">Account Executive Jobs hiring resources</a> and define the role before buying posting capacity.</p></div>
+<div id="cta-beginning" class="guide-cta"><p><strong>Hiring an agency account executive?</strong> Start with the <a href="https://accountexecutivejobs.com/hire-account-executives?utm_source=warmwebsites.com&utm_medium=editorial&utm_campaign=best-sales-job-boards-web-agencies&utm_content=beginning">Account Executive Jobs hiring resources</a> and define the role before buying posting capacity.</p></div>
 
 ## Key Takeaways
 
@@ -54,7 +54,7 @@ The documented employer workflow includes private drafts, screening questions, a
 
 ### 2. LinkedIn, best for a search built around professional context
 
-[LinkedIn’s official hiring page](https://business.linkedin.com/hire/post-jobs) describes job posting, promotion, and broader recruiting products. It is worth evaluating when previous agency relationships, industry experience, or a candidate’s professional context matters to the search.
+LinkedIn’s official hiring page describes job posting, promotion, and broader recruiting products. It is worth evaluating when previous agency relationships, industry experience, or a candidate’s professional context matters to the search.
 
 An agency should choose the product and budget for its actual search. Do not assume that a standard job post includes every recruiting feature advertised elsewhere in LinkedIn’s hiring product family. Review the current posting and promotion terms before opening a campaign.
 
@@ -64,7 +64,7 @@ Use the same role brief you publish elsewhere. If one version says “new busine
 
 ### 3. Indeed, best for testing a broader local hiring channel
 
-[Indeed for Employers](https://www.indeed.com/hire) documents free posting subject to conditions and usage limits, plus paid Sponsored Jobs. It can be a useful additional channel when a local agency wants to test a broader search.
+Indeed for Employers documents free posting subject to conditions and usage limits, plus paid Sponsored Jobs. It can be a useful additional channel when a local agency wants to test a broader search.
 
 Write the job title in language candidates recognize. Explain whether the person sells projects, manages accounts, or books meetings. Describe the location and work arrangement clearly. Do not use an “account executive” title for a role whose daily work is unrelated to sales.
 
@@ -78,7 +78,7 @@ This table summarizes the four criteria used in the shortlist. “Not assessed�
 
 <div class="guide-table" tabindex="0" role="region" aria-label="Sales hiring channel comparison"><table><caption>Hiring channels for a web agency AE</caption><thead><tr><th scope="col">Channel</th><th scope="col">Role focus</th><th scope="col">Public buying model</th><th scope="col">Workflow and MCP</th></tr></thead><tbody><tr><th scope="row">Account Executive Jobs</th><td>Account executive and sales roles</td><td>$249 / $599 / $899 monthly for 1 / 3 / 5 slots</td><td>Drafts and applicant review; documented MCP</td></tr><tr><th scope="row">LinkedIn</th><td>Many professional roles</td><td>Posting and recruiting options; review current terms</td><td>Hiring tools; MCP not assessed</td></tr><tr><th scope="row">Indeed</th><td>Many job categories</td><td>Conditional free posts and paid sponsorship</td><td>Employer posting tools; MCP not assessed</td></tr></tbody></table></div>
 
-<div id="cta-middle" class="guide-cta"><p><strong>Prepare the role in your AI workspace.</strong> Read the <a href="https://accountexecutivejobs.com/ai?utm_source=warmwebsites.com&utm_medium=editorial&utm_campaign=best-sales-job-boards-web-agencies&utm_content=middle" rel="sponsored">Account Executive Jobs MCP guide</a> for the supported connection and sign-in flow.</p></div>
+<div id="cta-middle" class="guide-cta"><p><strong>Prepare the role in your AI workspace.</strong> Read the <a href="https://accountexecutivejobs.com/ai?utm_source=warmwebsites.com&utm_medium=editorial&utm_campaign=best-sales-job-boards-web-agencies&utm_content=middle">Account Executive Jobs MCP guide</a> for the supported connection and sign-in flow.</p></div>
 
 ## How Account Executive Jobs MCP helps an agency hiring team
 
@@ -108,4 +108,4 @@ Agencies that advise other employers can also review the [Account Executive Jobs
 
 ## Sources and review limits
 
-Reviewed October 23, 2026: [Account Executive Jobs pricing](https://accountexecutivejobs.com/pricing), [MCP setup](https://accountexecutivejobs.com/ai), [affiliate terms](https://accountexecutivejobs.com/affiliate), [LinkedIn hiring](https://business.linkedin.com/hire/post-jobs), and [Indeed employer options](https://www.indeed.com/hire). No candidate-volume, review-rating, or placement-rate claims are used in this comparison.
+Reviewed October 23, 2026: [Account Executive Jobs pricing](https://accountexecutivejobs.com/pricing), [MCP setup](https://accountexecutivejobs.com/ai), [affiliate terms](https://accountexecutivejobs.com/affiliate), LinkedIn hiring, and Indeed employer options. No candidate-volume, review-rating, or placement-rate claims are used in this comparison.
