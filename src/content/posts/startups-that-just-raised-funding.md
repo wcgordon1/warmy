@@ -48,12 +48,16 @@ Do this by hand on a phone and a laptop. Write down only what you can show.
 
 A full redesign is a hard thing to sell to someone who just met you. Sell the smallest project that fixes something you showed them.
 
+<div style="overflow-x:auto">
+
 | What you found | Project to offer | What they get |
 | --- | --- | --- |
 | Gray link previews, missing descriptions | Share and search cleanup | Preview images and descriptions for the top 20 pages, plus a template for new ones |
 | Headline nobody can repeat | Homepage rewrite | One page, two headline options, tested on five strangers |
 | Roles buried or broken | Careers page | One fast page that pulls live openings from their hiring system |
 | Press release clearer than the site | Post-raise refresh | Homepage, about page and press kit brought up to date |
+
+</div>
 
 Put a price and a date on each. A fixed price gives a busy person something to approve, and an hourly rate gives them something to worry about.
 
